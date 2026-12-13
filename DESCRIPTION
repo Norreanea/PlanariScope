@@ -1,0 +1,25 @@
+Package: PlanariScope
+Title: Marker-Based Cell Population Annotation and Review
+Version: 0.1.1
+Authors@R: person("Anastasiia", "Zaremba", role = c("aut", "cre"),
+    email = "46593756+Norreanea@users.noreply.github.com")
+Description: Provides a uniform workflow for marker-based cell population
+    annotation of Seurat objects. The package standardizes curated marker
+    tables, supports bundled and user-supplied marker references, combines
+    multiple cluster annotation strategies, flags uncertain populations for
+    refinement, and produces marker review workbooks for manual curation.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends:
+    R (>= 4.1)
+Imports:
+    Matrix,
+    methods,
+    stats,
+    utils
+Suggests:
+    openxlsx,
+    Seurat,
+    SeuratObject,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
